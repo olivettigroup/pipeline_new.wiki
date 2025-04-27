@@ -70,10 +70,8 @@ _(As of May 2025)_
 👉 See the visualizations below.
 
 ### Publisher Distribution
-![Publisher Distribution](publisher_di
-![publisher_distribution](https://github.com/user-attachments/assets/ca2fe85d-c7f1-4aa6-b706-c5b6cfbd6087)
-stribution.png)
+![Publisher Distribution](publisher_distribution.png)(https://github.com/user-attachments/assets/ca2fe85d-c7f1-4aa6-b706-c5b6cfbd6087)
+
 
 ### Top Journals
-![Top Journals](top_journals.png)
-![top_journals](https://github.com/user-attachments/assets/0f71d278-c82b-4eea-a834-5bbe9d88d175)
+![Top Journals](top_journals.png)(https://github.com/user-attachments/assets/0f71d278-c82b-4eea-a834-5bbe9d88d175)
