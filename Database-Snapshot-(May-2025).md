@@ -68,6 +68,11 @@ _(As of May 2025)_
 - **Top Journals Histogram**
 
 👉 See the visualizations below.
+### Publisher Distribution
+![Publisher Distribution](publisher_distribution.png)
+
+### Top Journals
+![Top Journals](top_journals.png)
 
 ### Publisher Distribution
 ![Publisher Distribution](publisher_distribution.png)(https://github.com/user-attachments/assets/ca2fe85d-c7f1-4aa6-b706-c5b6cfbd6087)
