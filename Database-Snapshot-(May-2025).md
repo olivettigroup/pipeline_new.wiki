@@ -69,3 +69,5 @@ _(As of May 2025)_
 ### Top Journals
 ![Top Journals](https://github.com/user-attachments/assets/0f71d278-c82b-4eea-a834-5bbe9d88d175)
 
+### Year Distribution
+![Year Distribution](https://github.com/user-attachments/assets/93001e6e-fa11-46a1-9ee5-303a358d6427)
