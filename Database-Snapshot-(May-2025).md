@@ -43,6 +43,8 @@ _(As of May 2025)_
 | Informa UK Limited | 78,852 |
 | Springer US | 65,461 |
 
+### Publisher Distribution (Pie Chart)
+![Publisher Distribution Pie Chart](https://github.com/user-attachments/assets/4e909b1d-f26f-4deb-9db9-c197034806fa)
 ---
 
 ## 3. Top Journals (from metadata)
