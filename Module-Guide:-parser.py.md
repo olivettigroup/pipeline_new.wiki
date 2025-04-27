@@ -90,28 +90,29 @@ If parsing fails:
 
 ```json
 {
-  "doi": "10.1234/example",
-  "title": "Sample Title",
-  "authors": ["Author One", "Author Two"],
-  "journal": "Sample Journal",
-  "year": 2024,
-  "abstract": "Summary of the paper...",
-  "sections": [
-    {
-      "header": "Introduction",
-      "paragraphs": [
-        "Paragraph 1 text.",
-        "Paragraph 2 text."
-      ]
-    },
-    {
-      "header": "Methods",
-      "paragraphs": [
-        "Paragraph 1 text."
-      ]
-    }
-  ]
+    "doi": "10.xxxx/xxxx",
+    "title": "Title of the Paper",
+    "abstract": "Abstract text...",
+    "paragraphs": [
+        {
+            "text": "First paragraph text.",
+            "section": "Introduction",
+            "subsection": None
+        },
+        {
+            "text": "Second paragraph text.",
+            "section": "Introduction",
+            "subsection": None
+        },
+        {
+            "text": "Third paragraph text.",
+            "section": "Methods",
+            "subsection": "Sample Preparation"
+        },
+        ...
+    ]
 }
+
 ```
 
 ---
