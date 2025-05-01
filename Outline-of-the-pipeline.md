@@ -16,7 +16,7 @@ The typical workflow is:
 5. **Parser.py** processes the downloaded files and uploads structured content into MongoDB (`papers` database).
 6. **Errors** encountered during download or parsing are logged into the `scratch.errors` collection.
 
-![Pipeline schema](!(https://github.com/user-attachments/assets/e93defd9-7554-4f34-a7b7-e148a95c6c17))
+![Pipeline schema](![schema](https://github.com/user-attachments/assets/e93defd9-7554-4f34-a7b7-e148a95c6c17))
 ---
 
 ## Step 1: Search Stage
@@ -89,6 +89,3 @@ The typical workflow is:
 
 ---
 
-# 📈 Related Diagrams
-
-👉 See the "Overall Pipeline Flow" and "MongoDB Record Lifecycle" diagrams for a visual summary.
